@@ -329,6 +329,41 @@ Regularly review:
 3. Check user has Subscriber role or higher
 4. Ensure Application Passwords feature is enabled
 
+### Application Passwords Not Visible
+
+**Issue:** "Application Passwords" section is missing in User Profile
+
+Application Passwords require HTTPS in production or a development environment type.
+
+**Solution 1: Set Environment Type (Recommended)**
+
+Add to `wp-config.php`:
+
+```php
+define( 'WP_ENVIRONMENT_TYPE', 'local' );
+```
+
+Valid values: `local`, `development`, `staging`, `production`
+
+- **local/development**: Application Passwords work without HTTPS
+- **production**: HTTPS is required
+
+**Solution 2: Force Enable Application Passwords**
+
+Add to `wp-config.php` (before `require_once ABSPATH . 'wp-settings.php';`):
+
+```php
+add_filter( 'wp_is_application_passwords_available', '__return_true' );
+```
+
+**Solution 3: Enable for Specific Users**
+
+Add to theme's `functions.php`:
+
+```php
+add_filter( 'wp_is_application_passwords_available_for_user', '__return_true' );
+```
+
 ### Plugin Conflict
 
 **Issue:** MCP endpoint returns error
