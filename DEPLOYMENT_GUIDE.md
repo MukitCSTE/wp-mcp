@@ -85,6 +85,9 @@ To verify all plugins are active:
 - Go to **Plugins** in WordPress Admin
 - Confirm all required plugins show as **Active**
 
+<img width="1606" height="1514" alt="image" src="https://github.com/user-attachments/assets/6fd92907-f5fd-4981-bdf0-0471ed00cee9" />
+
+
 ---
 
 ## WordPress Configuration
@@ -139,7 +142,8 @@ Add this configuration to your Claude Desktop settings file:
       "env": {
         "WP_API_URL": "https://www.jtl-software.com/wp-json/mcp/mcp-adapter-default-server",
         "WP_API_USERNAME": "mcp-reader",
-        "WP_API_PASSWORD": "xxxx xxxx xxxx xxxx xxxx xxxx"  (! must be application password for that user not user own password)
+        "WP_API_PASSWORD": "xxxx xxxx xxxx xxxx xxxx xxxx"  (! must be application password for that user
+                                                                not user own password)
       }
     }
   },
@@ -149,7 +153,11 @@ Add this configuration to your Claude Desktop settings file:
     "coworkScheduledTasksEnabled": true
   }
 }
+
+
+
 ```
+<img width="1277" height="644" alt="image" src="https://github.com/user-attachments/assets/4e07392a-62d8-4841-82f7-48628048b2ef" />
 
 **Replace:**
 - `WP_API_USERNAME`: The WordPress username you created
