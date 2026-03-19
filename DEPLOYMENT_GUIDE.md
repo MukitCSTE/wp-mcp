@@ -40,7 +40,7 @@ Before you begin, ensure your WordPress installation meets these requirements:
 
 **IMPORTANT:** Activate plugins in this specific order:
 
-1. **First:** Abilities API (If WordPress 6.8.x only than need to install otherwise If you have 6.9 than no need to install cause this plugin is built in on WordPress 6.9)
+1. **First:** Abilities API 
 2. **Second:** MCP Adapter
 3. **Third:** MCP Adapter Readonly Abilities
 
