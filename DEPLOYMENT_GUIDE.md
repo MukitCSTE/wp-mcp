@@ -74,7 +74,7 @@ composer require wordpress/abilities-api wordpress/mcp-adapter
 
 ### Step 3: Install MCP Adapter Readonly Abilities Plugin
 
-1. Download the plugin: [mcp-adapter-readonly-abilities-1.0.0.zip](https://github.com/MukitCSTE/wp-readonly-mcp-abilities/releases/download/v1.0.0/mcp-adapter-readonly-abilities-1.0.0.zip)
+1. Download the plugin: [mcp-adapter-readonly-abilities-1.0.0.zip](https://github.com/MukitCSTE/wp-readonly-mcp-abilities/releases/tag/v1.0.0)
 2. In WordPress Admin, go to **Plugins > Add New > Upload Plugin**
 3. Upload the zip file and click **Install Now**
 4. Click **Activate**
